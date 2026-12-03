@@ -3,7 +3,7 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em><em>✏️ Computer Science student at Laurentian University building full-stack web apps, mobile apps, and applied AI/data tools—with a focus on understanding how systems work from the ground up.</em></em>
+- 💡 <em><em>✏️ Computer Science student at Laurentian University building full-stack web apps, mobile apps, and applied AI/data tools with a focus on understanding how systems work from the ground up.</em></em>
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
